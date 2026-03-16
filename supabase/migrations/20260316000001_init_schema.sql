@@ -38,7 +38,8 @@ CREATE TABLE training_sessions (
   score_logic int CHECK (score_logic BETWEEN 0 AND 100),
   score_relevance int CHECK (score_relevance BETWEEN 0 AND 100),
   ai_feedback text,
-  completed_at timestamptz DEFAULT now() NOT NULL
+  created_at timestamptz DEFAULT now() NOT NULL,
+  completed_at timestamptz
 );
 
 -- 用户进度
